@@ -28,7 +28,7 @@ Activate the environment first, then use plain `python` commands:
 
 ```bash
 git clone https://github.com/Grik301/Rob801exam.git
-cd Rob801exam
+cd Rob801Exam
 conda create --name simtoreal python=3.11
 conda activate simtoreal
 pip install -r requirements.txt

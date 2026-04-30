@@ -1,0 +1,98 @@
+{
+  "task": "stacking",
+  "policy": "pomcp",
+  "seed": 0,
+  "observation_noise": 0.05,
+  "total_reward": 22.7,
+  "success": true,
+  "invalid_actions": 0,
+  "episode_length": 3,
+  "actions": [
+    "place_obj1_on_goal",
+    "place_obj2_on_obj1",
+    "place_obj3_on_obj2"
+  ],
+  "observations": [
+    "placed:obj1:on:goal",
+    "noisy:ambiguous_stack_sensor",
+    "stack_complete"
+  ],
+  "state_sequence": [
+    {
+      "obj1": "table",
+      "obj2": "table",
+      "obj3": "table"
+    },
+    {
+      "obj1": "goal",
+      "obj2": "table",
+      "obj3": "table"
+    },
+    {
+      "obj1": "goal",
+      "obj2": "obj1",
+      "obj3": "table"
+    },
+    {
+      "obj1": "goal",
+      "obj2": "obj1",
+      "obj3": "obj2"
+    }
+  ],
+  "step_records": [
+    {
+      "step_index": 0,
+      "action": "place_obj1_on_goal",
+      "observation": "placed:obj1:on:goal",
+      "reward": 0.9,
+      "state_before": {
+        "obj1": "table",
+        "obj2": "table",
+        "obj3": "table"
+      },
+      "state_after": {
+        "obj1": "goal",
+        "obj2": "table",
+        "obj3": "table"
+      },
+      "valid": true,
+      "reason": "valid"
+    },
+    {
+      "step_index": 1,
+      "action": "place_obj2_on_obj1",
+      "observation": "noisy:ambiguous_stack_sensor",
+      "reward": 0.9,
+      "state_before": {
+        "obj1": "goal",
+        "obj2": "table",
+        "obj3": "table"
+      },
+      "state_after": {
+        "obj1": "goal",
+        "obj2": "obj1",
+        "obj3": "table"
+      },
+      "valid": true,
+      "reason": "valid"
+    },
+    {
+      "step_index": 2,
+      "action": "place_obj3_on_obj2",
+      "observation": "stack_complete",
+      "reward": 20.9,
+      "state_before": {
+        "obj1": "goal",
+        "obj2": "obj1",
+        "obj3": "table"
+      },
+      "state_after": {
+        "obj1": "goal",
+        "obj2": "obj1",
+        "obj3": "obj2"
+      },
+      "valid": true,
+      "reason": "valid"
+    }
+  ]
+}

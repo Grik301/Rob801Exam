@@ -1,0 +1,6 @@
+Cube stacking results
+=====================
+
+policy | episodes | avg_reward | success_rate | avg_invalid | avg_len
+------ | -------- | ---------- | ------------ | ----------- | -------
+pomcp | 5 | 22.700 | 1.000 | 0.000 | 3.000
